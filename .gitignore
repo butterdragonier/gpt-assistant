@@ -1,0 +1,23 @@
+# Codex local auth and session state
+.codex/
+**/.codex/
+
+# Auth and credential files
+auth.json
+**/auth.json
+credentials.json
+**/credentials.json
+credentials.yml
+credentials.yaml
+*.credentials
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Environment files that may hold secrets
+.env
+.env.*
+*.env
+secrets.json
+**/secrets.json
